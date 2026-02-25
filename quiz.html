@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JS Timer Quiz</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+   <div class="quiz-container">
+    <div class="header">
+        <h1>Quick Quiz</h1>
+        <div id="timer-box">⏳ <span id="timer">10</span>s</div>
+    </div>
+    <div id="warning-msg"></div>
+
+    <form id="quiz-form">
+        <div class="question">
+            <p>1. What does JS stand for?</p>
+            <label><input type="radio" name="q1" value="a"> JavaSource</label>
+            <label><input type="radio" name="q1" value="b"> JavaScript</label>
+        </div>
+        <div class="question">
+            <p>2. 2 + 2 = ?</p>
+            <label><input type="radio" name="q2" value="a"> 4</label>
+            <label><input type="radio" name="q2" value="b"> 22</label>
+        </div>
+        <div class="question">
+            <p>3. Which keyword declares a constant?</p>
+            <label><input type="radio" name="q3" value="a"> let</label>
+            <label><input type="radio" name="q3" value="b"> const</label>
+        </div>
+        <div class="question">
+            <p>4. Symbol for strict equality?</p>
+            <label><input type="radio" name="q4" value="a"> ==</label>
+            <label><input type="radio" name="q4" value="b"> ===</label>
+        </div>
+        <div class="question">
+            <p>5. Inside which HTML element do we put JS?</p>
+            <label><input type="radio" name="q5" value="a"> &lt;script&gt;</label>
+            <label><input type="radio" name="q5" value="b"> &lt;js&gt;</label>
+        </div>
+        
+        <button type="submit" id="submit-btn">Finish Quiz</button>
+    </form>
+    <div id="result-card" class="hidden">
+        <h2 id="score-display"></h2>
+        <button onclick="location.reload()">Try Again</button>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
